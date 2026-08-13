@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Grok Conversation Toolbox",
+  "version": "2.0.0",
+  "description": "Export Grok conversations in multiple formats and create server-side conversation branches.",
+  "host_permissions": [
+    "https://grok.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://grok.com/*"
+      ],
+      "js": [
+        "dist/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

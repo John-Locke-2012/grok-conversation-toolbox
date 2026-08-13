@@ -1,0 +1,15 @@
+{
+  "name": "grok-conversation-toolbox",
+  "version": "2.0.0",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "build": "npm run build:extension",
+    "build:extension": "node scripts/build-extension.mjs",
+    "test": "npm run build:extension && node --test tests/extension-modules.test.mjs"
+  },
+  "type": "module"
+}

@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Grok 对话工具箱",
+  "version": "2.0.0",
+  "description": "为 Grok 加入多格式对话导出和服务端会话分支。",
+  "host_permissions": [
+    "https://grok.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://grok.com/*"
+      ],
+      "js": [
+        "dist/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
